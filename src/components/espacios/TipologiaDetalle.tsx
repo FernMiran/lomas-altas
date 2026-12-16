@@ -56,7 +56,7 @@ export default function TipologiaDetalle({ tipologia }: TipologiaDetalleProps) {
   const waMensaje = encodeURIComponent(
     `Hola, me interesa conocer disponibilidad y cotización de la ${tipologia.nombre} (${tipologia.codigo}) en Lomas Altas.`
   );
-  const waHref = `https://wa.me/525610706351?text=${waMensaje}`;
+  const waHref = `https://wa.me/525635316663?text=${waMensaje}`;
 
   // Percentages for the area bar
   const pctInterior = Math.round((tipologia.areas.interior / tipologia.areas.total) * 100);

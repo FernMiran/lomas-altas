@@ -682,7 +682,7 @@ export const FICHA: readonly FichaFila[] = [
 
 export const CONTACTO = {
   tel: "56 1070 6351",
-  telHref: "tel:+525610706351",
+  telHref: "tel:+525635316663",
   mail: "ventas@siermend.com",
   direccion: "Av. Lomas Verdes y P.º de Lomas Verdes, 53125 Naucalpan de Juárez, Méx.",
 } as const;

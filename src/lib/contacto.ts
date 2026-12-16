@@ -12,16 +12,16 @@ export const CANALES = ["Llamada", "WhatsApp", "Correo"] as const;
 export type Canal = (typeof CANALES)[number];
 
 // VERIFICAR CON EL CLIENTE: horarios de la sala de ventas y, sobre todo, el
-// WhatsApp. Se asume wa.me/525610706351 (México ya no usa el 1 despues del 52).
+// WhatsApp. Se asume wa.me/525635316663 (México ya no usa el 1 despues del 52).
 // Un wa.me roto es una fuga de leads silenciosa: probarlo en un dispositivo real
 // antes de publicar. Si el numero no tiene cuenta, la tercera puerta debe apuntar
 // a #solicitud en lugar de dejar un enlace muerto.
 export const CONTACTO = {
   telFmt: "56 1070 6351",
-  telHref: "tel:+525610706351",
+  telHref: "tel:+525635316663",
   mail: "ventas@siermend.com",
   mailHref: "mailto:ventas@siermend.com?subject=Informes%20Lomas%20Altas",
-  wa: "https://wa.me/525610706351?text=Hola%2C%20me%20interesa%20Lomas%20Altas%20en%20Lomas%20Verdes.%20Quisiera%20informaci%C3%B3n%20de%20disponibilidad.",
+  wa: "https://wa.me/525635316663?text=Hola%2C%20me%20interesa%20Lomas%20Altas%20en%20Lomas%20Verdes.%20Quisiera%20informaci%C3%B3n%20de%20disponibilidad.",
   dir1: "Avenida Lomas Verdes esq. P.º de Lomas Verdes",
   dir2: "53125 Naucalpan de Juárez, Estado de México",
   maps: "https://maps.google.com/?q=19.517566,-99.267787",
